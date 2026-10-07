@@ -1,0 +1,214 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* background-color: black; */
+    font-family: SF Pro Text, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+}
+
+/* NAV BAR */
+
+header {
+    background-color: #1d1d1fec;
+    width: 100%;
+    height: 45px;
+    padding: 10px;
+    position: fixed;
+    align-items: center;
+    padding-top: 5px;
+    padding-bottom: 6px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    font-size: 12px;
+    /* font-family: SF Pro Text, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif; */
+    /* background-color: #1d1d1f; */
+}
+
+a,
+i {
+    text-decoration: none;
+    color: #a4a4a6;
+    margin-top: 7px;
+    font-style: normal;
+    font-weight: thin;
+    margin-bottom: 10px;
+}
+
+i {
+    font-size: 16px;
+}
+
+i:hover {
+    cursor: pointer;
+}
+
+.fa-apple {
+    font-size: 19px;
+    color: white;
+}
+
+/* FIRST BOX */
+
+.f-box {
+    background-color: black;
+    text-align: center;
+    padding-top: 80px;
+    color: white;
+
+}
+
+h1 {
+    font-size: 56px;
+    font-weight: thin;
+    font-style: normal;
+}
+
+h2 {
+    font-size: 26px;
+    margin: 6px;
+}
+
+#buttonsBOX {
+    margin: 14px;
+    margin-bottom: 0;
+}
+
+button {
+    border: 2px solid #0078df;
+    padding: 11px 20px;
+    margin: 8px;
+    border-radius: 23px;
+    font-size: 18px;
+}
+
+button:hover {
+    cursor: pointer;
+}
+
+.learn-more {
+    background-color: #0078df;
+    color: white;
+}
+
+.buy {
+    background-color: black;
+    color: #0078df;
+
+}
+
+.buy:hover {
+    background-color: #0078df;
+    color: white;
+}
+
+.img-1>img {
+    margin-bottom: 10px;
+    width: 100%;
+    height: 100%;
+}
+
+/* SECOND BOX */
+
+.s-box {
+    background-color: #f6f5f8;
+    text-align: center;
+    padding-top: 40px;
+    color: white;
+}
+
+.p-2{
+    color: #7f7f84;
+    font-size: 18px ;
+    font-weight: 400;
+    padding: 8px;
+}
+
+.view-pricing {
+    background-color: #f6f5f8;
+    color: #0078df;
+}
+
+.view-pricing:hover {
+    background-color: #0078df;
+    color: white;
+}
+
+.img-2 {
+    object-fit: contain;
+    width: 320px;
+    height: 380px;
+    background-color: #f6f5f8;
+}
+
+    /* THIRD BOX */
+
+.t-box{
+    background-image: url(images/WATCH.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 520px 600px ;
+    /* object-fit: contain; */
+    background-color: black;
+    margin-top: 10px;
+    min-height: 600px ;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 340px;
+    justify-content: center;
+    color: rgb(221, 220, 220);
+    font-style: normal;
+    font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}  
+/* 
+.t-box>img{
+    object-fit: contain;
+     width: 680px;
+     height: auto;    
+} */
+
+.t-box-1{
+    font-size: 45px;
+}
+
+
+.t-box-2{
+   font-size: 25px;
+   font-weight: 600;
+}
+
+.b-2{
+    display: flex;
+    justify-content: center;
+}
+
+
+     /* SUB BOXES */
+
+.SUB-BOXES{
+    display: flex;
+    flex-wrap: wrap;
+}  
+
+.sub-boxes-img{
+    object-fit: contain;
+    width: 100%;
+    height: auto;
+}
+
+.BOX-NO-1{
+    width: 50%;
+    text-align: center;
+    background-color: black;
+    margin: 10px;
+    color: white;
+    
+}     
