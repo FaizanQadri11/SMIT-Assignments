@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+body{
+    font-family: "Montserrat", sans-serif;
+    background-color:#f4f4f4;
+}
+
+.main-logo{
+    object-fit: contain;
+    height: 50px;
+    width: auto;
+}
+
+.navbar {
+    font-size: 19px;
+    position: fixed !important;
+    z-index: 100;
+    width: 100%;
+}
+
+ .btn{
+     font-size: 19px;
+     font-weight: bold;
+
+}
+
+
+
+.carousel{
+    padding-top: 75px;
+}
+
+.slide{
+    height: 600px;
+    width: 100%;
+}
+
+
+
+
+#MEN  {
+    padding-top: 100PX;
+    background-color: #f4f4f4;
+}
+
+#WOMEN , #KIDS {
+    background-color: #f4f4f4;
+}
+
+
+.cards-div{
+
+    display: flex;
+    justify-content: space-evenly;
+}
+
+
+h1{
+    text-align: center;
+    padding: 19px;
+    padding-top: 100PX;
+    padding-bottom: 40px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.view-all{
+     display: flex;
+     justify-content: center;
+    padding-top: 70px;
+}
+
+
+.footer{
+    padding: 40px 120px 20px 120px;
+    font-style: normal;
+    font-size: 17px;
+    background-color: #f4f4f4;
+}
+
+
+.footer-div-1>a  {
+    text-decoration: none;
+    color: black;
+}
+
+ .footer-div-1{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+ }
